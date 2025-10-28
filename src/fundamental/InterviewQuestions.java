@@ -215,11 +215,11 @@ public class InterviewQuestions {
 							
 										
 //					System.out.println(Integer.parseInt(revNumbStr));
-					if(str.equals(revStr)) {
-						System.out.println(str+ " : is a palindrome");
+					if(str.equals(revStr)) {  //== is getting issue so we need to equals method
+						System.out.println(str+ " is a palindrome");
 						
 					}else {
-						System.out.println(str+ " : is not a palindrome");
+						System.out.println(str+ " is not a palindrome");
 					}
 					
 					
